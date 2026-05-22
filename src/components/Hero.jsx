@@ -123,9 +123,9 @@ export default function Hero() {
             <div className="profile-image-glow" />
             <div className="profile-image-frame">
               <img
-                src="/images/profile.png"
+                src="/images/profile.jpg"
                 alt="Alvin Merano"
-                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', transform: 'scale(1.5)', transformOrigin: 'top center', borderRadius: 'inherit' }}
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 5%', transform: 'scale(1.6)', transformOrigin: 'top center', borderRadius: 'inherit' }}
               />
             </div>
 

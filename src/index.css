@@ -503,10 +503,27 @@ img { max-width: 100%; height: auto; }
   position: relative;
   width: 100%; height: 100%;
   border-radius: 50%;
-  border: 4px solid var(--primary);
+  border: 4px solid transparent;
+  background: linear-gradient(var(--bg-card), var(--bg-card)) padding-box,
+              linear-gradient(135deg, var(--primary), var(--purple), var(--cyan)) border-box;
   box-shadow: 0 0 30px rgba(99,102,241,0.3), 0 0 60px rgba(99,102,241,0.1);
   overflow: hidden;
-  background: var(--bg-card);
+}
+
+.profile-image-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(99,102,241,0.35) 0%,
+    rgba(167,139,250,0.2) 50%,
+    rgba(56,189,248,0.15) 100%
+  );
+  mix-blend-mode: multiply;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .profile-placeholder {
@@ -550,7 +567,7 @@ img { max-width: 100%; height: auto; }
 
 .badge-libs { font-size: 0.75rem; color: var(--text-secondary); font-weight: 400; }
 
-.badge-1 { top: 5%; right: -8%; animation-delay: 0s; }
+.badge-1 { top: -8%; right: -8%; animation-delay: 0s; }
 .badge-2 { bottom: 20%; right: -12%; animation-delay: 1s; }
 .badge-3 { top: 45%; left: -12%; animation-delay: 2s; }
 
@@ -1525,7 +1542,7 @@ img { max-width: 100%; height: auto; }
 
 /* Profile frame glow — indigo aura */
 .profile-image-frame {
-  box-shadow: 0 0 40px rgba(99,102,241,0.25), 0 0 80px rgba(99,102,241,0.1);
+  box-shadow: 0 0 40px rgba(99,102,241,0.25), 0 0 80px rgba(167,139,250,0.1), 0 0 120px rgba(56,189,248,0.06);
 }
 
 /* Profile glow orb */

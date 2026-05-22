@@ -40,9 +40,9 @@ function GitHubActivity() {
 
   const getColor = (v) => {
     if (v < 0.2) return 'rgba(255,255,255,0.05)'
-    if (v < 0.45) return 'rgba(255,107,53,0.25)'
-    if (v < 0.7) return 'rgba(255,107,53,0.55)'
-    return '#ff6b35'
+    if (v < 0.45) return 'rgba(99,102,241,0.3)'
+    if (v < 0.7) return 'rgba(167,139,250,0.6)'
+    return '#6366f1'
   }
 
   return (
@@ -61,7 +61,7 @@ function GitHubActivity() {
         cursor: 'pointer',
         transition: 'border-color 0.3s ease, background 0.3s ease',
       }}
-        onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(255,107,53,0.4)'; e.currentTarget.style.background = 'rgba(255,107,53,0.04)' }}
+        onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(99,102,241,0.4)'; e.currentTarget.style.background = 'rgba(99,102,241,0.05)' }}
         onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.08)'; e.currentTarget.style.background = 'rgba(255,255,255,0.03)' }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem' }}>
@@ -91,7 +91,7 @@ function GitHubActivity() {
                       borderRadius: 3,
                       background: getColor(v),
                       transition: 'background 0.8s ease',
-                      boxShadow: v > 0.7 ? '0 0 5px rgba(255,107,53,0.6)' : 'none',
+                      boxShadow: v > 0.7 ? '0 0 6px rgba(99,102,241,0.7)' : 'none',
                     }}
                   />
                 )
@@ -105,7 +105,7 @@ function GitHubActivity() {
             <div key={i} style={{ width: 10, height: 10, borderRadius: 2, background: getColor(v) }} />
           ))}
           <span style={{ fontSize: '0.7rem', color: 'var(--text-muted)' }}>More</span>
-          <span style={{ fontSize: '0.7rem', color: 'rgba(255,107,53,0.6)', marginLeft: '0.5rem' }}>
+          <span style={{ fontSize: '0.7rem', color: 'rgba(99,102,241,0.8)', marginLeft: '0.5rem' }}>
             <i className="fab fa-github" style={{ marginRight: '0.3rem' }} />DaVinziCode ↗
           </span>
         </div>

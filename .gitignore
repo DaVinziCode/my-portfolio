@@ -36,3 +36,5 @@ Thumbs.db
 # Internal planning files
 .planning/
 davinzibrain/
+
+.vercel
