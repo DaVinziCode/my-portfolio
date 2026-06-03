@@ -8,6 +8,7 @@ import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import KineticGrid from './components/KineticGrid'
 
 export default function App() {
   const [loading, setLoading] = useState(true)
@@ -22,9 +23,10 @@ export default function App() {
   if (loading) return <LoadingScreen onDone={() => setLoading(false)} />
 
   return (
-    <div style={{ background: 'var(--bg-dark)', color: 'var(--text-primary)', minHeight: '100vh' }}>
+    <div style={{ background: 'var(--bg-dark)', color: 'var(--text-primary)', minHeight: '100vh', position: 'relative' }}>
+      <KineticGrid />
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
-      <main className="main-content">
+      <main className="main-content" style={{ position: 'relative', zIndex: 1 }}>
         <Hero />
         <About />
         <Skills />
